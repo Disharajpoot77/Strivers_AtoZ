@@ -5,7 +5,7 @@ int main(){
 
 	int arr[6];
 	for(int i=0;i<6; i++){
-		cin>>arr[i];
+		cin>>arr[i]; 
 	}
 
 	int sintu=0,mintu=0,pintu=5;
